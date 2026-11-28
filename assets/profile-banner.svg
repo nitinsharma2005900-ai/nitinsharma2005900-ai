@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">Nitin Sharma — Full-stack, Python and AI engineering</title><desc id="desc">Dark emerald developer portfolio banner with subtle geometric accents.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091a18"/><stop offset="1" stop-color="#123e33"/></linearGradient><linearGradient id="line"><stop stop-color="#65e6b0"/><stop offset="1" stop-color="#d5bd82"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#b4e2ca" stroke-opacity=".07"/></pattern></defs>
+<rect width="1200" height="310" rx="22" fill="url(#bg)"/><rect width="1200" height="310" rx="22" fill="url(#grid)"/>
+<g fill="none" stroke="#79d3ad" opacity=".22"><circle cx="1010" cy="155" r="112"/><circle cx="1010" cy="155" r="84"/><circle cx="1010" cy="155" r="56"/><path d="M850 155h320M1010 10v290M897 42l226 226M897 268L1123 42"/></g>
+<g fill="#8af3c1"><circle cx="1010" cy="43" r="5"/><circle cx="1094" cy="155" r="5"/><circle cx="954" cy="155" r="4"/></g>
+<path d="M52 49h62" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+<text x="52" y="83" fill="#9ee2bf" font-family="monospace" font-size="15" letter-spacing="3">DEVELOPER PORTFOLIO / INDIA</text>
+<text x="48" y="155" fill="#f5faf5" font-family="Arial, sans-serif" font-size="65" font-weight="700" letter-spacing="1">NITIN SHARMA</text>
+<text x="52" y="195" fill="#c2e4d5" font-family="Arial, sans-serif" font-size="24">Full-Stack Development · Python Backend · Applied AI</text>
+<rect x="52" y="228" width="251" height="34" rx="17" fill="#1b493b" stroke="#62c99c" stroke-opacity=".5"/>
+<text x="72" y="250" fill="#d3f5e4" font-family="monospace" font-size="14">BUILD · TEST · DEPLOY</text>
+<text x="1010" y="166" text-anchor="middle" fill="#e1f6e9" font-family="monospace" font-size="33" font-weight="700">&lt;/&gt;</text></svg>
