@@ -10,12 +10,16 @@
 
 ## About me
 
+<table><tr><td width="120" valign="top"><img src="https://avatars.githubusercontent.com/u/226306362?v=4" width="112" alt="Current GitHub profile picture"></td><td valign="top">
+
 I'm a Computer Science graduate from Indore, India, focused on Python backend engineering, full-stack development and applied AI. I enjoy turning business requirements into responsive applications, reliable APIs, secure database workflows and practical automation.
 
 - **Backend:** REST APIs, authentication, authorization and relational databases.
 - **Frontend:** responsive React and Next.js applications.
 - **Applied AI:** agent orchestration, RAG, research automation and guarded SQL analytics.
 - **Engineering:** Docker, testing, GitHub Actions and cloud deployment.
+
+</td></tr></table>
 
 ## Technology toolkit
 
@@ -40,25 +44,35 @@ I'm a Computer Science graduate from Indore, India, focused on Python backend en
 
 </div>
 
-## Selected enterprise projects
+## Featured enterprise projects
 
-| Project | What it demonstrates | Explore |
-| :--- | :--- | :--- |
-| **InsureCore** | Insurance quotes, underwriting, policies, claims and deterministic settlements | [Source](https://github.com/nitinsharma2005900-ai/Insure-Core) · [Live demo](https://web-ivory-alpha-56.vercel.app) |
-| **AgentSphere** | Multi-tenant AI agents, knowledge retrieval and approval workflows | [Source](https://github.com/nitinsharma2005900-ai/AgentSphere) · [Live demo](https://agentsphere-zeta.vercel.app) |
-| **EnterpriseX ERP** | Enterprise operations and finance-oriented business workflows | [Source](https://github.com/nitinsharma2005900-ai/EnterpriseX-ERP) · [Live demo](https://enterprisex-erp.vercel.app) |
-| **RouteSphere** | Shipment dispatch, fleet operations and delivery evidence | [Source](https://github.com/nitinsharma2005900-ai/RouteSphere) · [Live demo](https://routesphere.vercel.app) |
-| **PeopleCore** | Employee lifecycle, attendance, leave and payroll | [Source](https://github.com/nitinsharma2005900-ai/PeopleCore-HRMS) · [Live demo](https://peoplecore-hrms-five.vercel.app) |
-| **EduSphere** | Course authoring, learning progression and credentials | [Source](https://github.com/nitinsharma2005900-ai/EduSphere) · [Demo](https://web-production-4feff415.up.railway.app) |
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/nitinsharma2005900-ai/Insure-Core"><img src="assets/projects/insurecore.svg" alt="InsureCore: Quotes, underwriting and claims" width="100%"></a><br/><a href="https://github.com/nitinsharma2005900-ai/Insure-Core">Source code</a> · <a href="https://web-ivory-alpha-56.vercel.app">Live demo</a></td>
+<td width="50%" valign="top"><a href="https://github.com/nitinsharma2005900-ai/AgentSphere"><img src="assets/projects/agentsphere.svg" alt="AgentSphere: Multi-tenant agents and knowledge" width="100%"></a><br/><a href="https://github.com/nitinsharma2005900-ai/AgentSphere">Source code</a> · <a href="https://agentsphere-zeta.vercel.app">Live demo</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/nitinsharma2005900-ai/EnterpriseX-ERP"><img src="assets/projects/enterprisex.svg" alt="EnterpriseX ERP: Enterprise resource planning" width="100%"></a><br/><a href="https://github.com/nitinsharma2005900-ai/EnterpriseX-ERP">Source code</a> · <a href="https://enterprisex-erp.vercel.app">Live demo</a></td>
+<td width="50%" valign="top"><a href="https://github.com/nitinsharma2005900-ai/RouteSphere"><img src="assets/projects/routesphere.svg" alt="RouteSphere: Dispatch and delivery operations" width="100%"></a><br/><a href="https://github.com/nitinsharma2005900-ai/RouteSphere">Source code</a> · <a href="https://routesphere.vercel.app">Live demo</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/nitinsharma2005900-ai/PeopleCore-HRMS"><img src="assets/projects/peoplecore.svg" alt="PeopleCore: Employee lifecycle and attendance" width="100%"></a><br/><a href="https://github.com/nitinsharma2005900-ai/PeopleCore-HRMS">Source code</a> · <a href="https://peoplecore-hrms-five.vercel.app">Live demo</a></td>
+<td width="50%" valign="top"><a href="https://github.com/nitinsharma2005900-ai/EduSphere"><img src="assets/projects/edusphere.svg" alt="EduSphere: Learning and credential workflows" width="100%"></a><br/><a href="https://github.com/nitinsharma2005900-ai/EduSphere">Source code</a> · <a href="https://web-production-4feff415.up.railway.app">Live demo</a></td>
+</tr>
+</table>
 
-## AI engineering projects
+## Applied AI & developer tools
 
-| Project | Technical focus | Explore |
-| :--- | :--- | :--- |
-| **Autonomous Code Review Agent** | LangGraph, PR review, human approval, refactoring | [Source](https://github.com/nitinsharma2005900-ai/autonomous-code-reviewagent) |
-| **Multi-Agent Market Research** | CrewAI, market research, Pandas, PDF reports | [Source](https://github.com/nitinsharma2005900-ai/market-research-ai-agent) · [Demo](https://market-research-ai-agent.onrender.com/) |
-| **Advanced RAG Agent** | Hybrid retrieval, parent-child chunking, reranking and semantic memory | [Source](https://github.com/nitinsharma2005900-ai/nitinsharma-ai) · [Demo](https://nitinsharma-ai.onrender.com/) |
-| **SQL Analytics Agent** | Text-to-SQL, self-correction, read-only query guardrails | [Source](https://github.com/nitinsharma2005900-ai/SQL-DATABASE-DATA-ANALYTICS) |
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/nitinsharma2005900-ai/autonomous-code-reviewagent"><img src="assets/projects/review.svg" alt="Code Review Agent: PR review and human approval" width="100%"></a><br/><a href="https://github.com/nitinsharma2005900-ai/autonomous-code-reviewagent">Source code</a></td>
+<td width="50%" valign="top"><a href="https://github.com/nitinsharma2005900-ai/market-research-ai-agent"><img src="assets/projects/research.svg" alt="Market Research AI: Multi-agent analytics and PDF reports" width="100%"></a><br/><a href="https://github.com/nitinsharma2005900-ai/market-research-ai-agent">Source code</a> · <a href="https://market-research-ai-agent.onrender.com/">Live demo</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/nitinsharma2005900-ai/nitinsharma-ai"><img src="assets/projects/rag.svg" alt="Advanced RAG Agent: Hybrid search and semantic memory" width="100%"></a><br/><a href="https://github.com/nitinsharma2005900-ai/nitinsharma-ai">Source code</a> · <a href="https://nitinsharma-ai.onrender.com/">Live demo</a></td>
+<td width="50%" valign="top"><a href="https://github.com/nitinsharma2005900-ai/SQL-DATABASE-DATA-ANALYTICS"><img src="assets/projects/sql.svg" alt="SQL Analytics Agent: Guarded SQL and self-correction" width="100%"></a><br/><a href="https://github.com/nitinsharma2005900-ai/SQL-DATABASE-DATA-ANALYTICS">Source code</a></td>
+</tr>
+</table>
 
 Demo URLs are from project documentation or previous deployments; hosting availability can vary. See individual repositories for current verification evidence, scope and limitations. All demonstrations use synthetic or sandbox data where applicable.
 
