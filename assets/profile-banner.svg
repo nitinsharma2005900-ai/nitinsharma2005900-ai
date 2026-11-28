@@ -1,1 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img"><title>Nitin Sharma, software engineering portfolio</title><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091922"/><stop offset=".66" stop-color="#173834"/><stop offset="1" stop-color="#142A33"/></linearGradient><linearGradient id="a"><stop stop-color="#65e6b0"/><stop offset="1" stop-color="#dfc58e"/></linearGradient><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#b5e6d0" stroke-opacity=".06" fill="none"/></pattern><linearGradient id="shine"><stop stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#94e7c5" stop-opacity=".20"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><clipPath id="hero"><rect width="1200" height="280" rx="20"/></clipPath></defs><rect width="1200" height="280" rx="20" fill="url(#bg)"/><rect width="1200" height="280" rx="20" fill="url(#g)"/><path d="M48 47h88" stroke="url(#a)" stroke-width="4" stroke-linecap="round"/><g font-family="Arial,sans-serif"><text x="48" y="78" font-size="14" font-family="monospace" letter-spacing="2.8" fill="#9cdabf">DEVELOPER PORTFOLIO / 2026</text><text x="45" y="149" font-size="64" font-weight="700" fill="#f4faf6">Nitin Sharma</text><text x="49" y="190" font-size="24" fill="#c3ded5">Software engineering · Python backend · Applied AI</text><text x="49" y="239" font-size="14" letter-spacing="1.5" fill="#d7c59b">DESIGN WITH INTENT  /  BUILD WITH CARE</text></g><g transform="translate(1000 140)"><circle r="97" fill="none" stroke="#9cddc5" stroke-opacity=".18"/><circle r="76" fill="#12352e" stroke="#65e6b0" stroke-opacity=".6"/><circle r="58" fill="#0e262a" stroke="#7dc4ac" stroke-opacity=".3"/><text x="0" y="14" text-anchor="middle" font-family="Arial,sans-serif" font-size="48" font-weight="700" fill="#e4f4eb">NS</text><g><circle cx="0" cy="-97" r="4.5" fill="#65e6b0"/><circle cx="97" cy="0" r="3" fill="#dfc58e"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/></g></g><path d="M0 278h1200" stroke="url(#a)" stroke-width="3"/><g clip-path="url(#hero)"><rect x="-260" y="0" width="260" height="3" fill="url(#shine)"><animate attributeName="x" from="-260" to="1200" dur="8s" repeatCount="indefinite"/></rect></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="title desc"><title id="title">Nitin Sharma — Software developer portfolio</title><desc id="desc">Animated deep charcoal and emerald banner with a rotating coding symbol and developer specialties.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1420"/><stop offset=".62" stop-color="#102C2C"/><stop offset="1" stop-color="#142F34"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#6DE9B8"/><stop offset="1" stop-color="#E5C68B"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#40BFA4" stop-opacity=".18"/><stop offset="1" stop-color="#40BFA4" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#B4EAD9" stroke-opacity=".065"/></pattern>
+<clipPath id="frame"><rect width="1200" height="370" rx="24"/></clipPath>
+<clipPath id="type"><rect x="62" y="229" width="700" height="38"><animate attributeName="width" values="0;700;700" keyTimes="0;.6;1" dur="3.8s" fill="freeze"/></rect></clipPath>
+<style>@media(prefers-reduced-motion:reduce){.motion{display:none}.typing{clip-path:none}}</style>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="370" fill="url(#bg)"/><rect width="1200" height="370" fill="url(#grid)"/>
+<circle cx="970" cy="182" r="270" fill="url(#halo)"/>
+<g font-family="Arial,sans-serif">
+<rect x="60" y="43" width="68" height="4" rx="2" fill="url(#accent)"/>
+<text x="60" y="78" font-size="15" letter-spacing="3" fill="#99D9C0" font-family="monospace">SOFTWARE DEVELOPER / PORTFOLIO</text>
+<text x="56" y="155" font-size="76" font-weight="700" fill="#F4F8F6">Nitin Sharma</text>
+<text x="60" y="201" font-size="24" fill="#BBD9D3">Python Backend · Full-Stack · Applied AI</text>
+<rect x="60" y="230" width="680" height="39" rx="9" fill="#0A1C24" stroke="#31574E"/>
+<text x="76" y="255" font-size="17" fill="#76E6B9" font-family="monospace">&gt;_</text>
+<g class="typing" clip-path="url(#type)"><text x="117" y="255" font-size="17" fill="#E5F2ED" font-family="monospace">Build reliable APIs. Ship useful software.</text></g>
+<rect class="motion" x="570" y="241" width="8" height="18" rx="1" fill="#75E6B9"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.4s" repeatCount="indefinite"/></rect>
+<circle cx="65" cy="309" r="5" fill="#6DE9B8"/><text x="80" y="315" fill="#D0E7DC" font-size="16">Open to software engineering opportunities</text>
+<text x="60" y="344" fill="#8DAFA9" font-size="13" letter-spacing="1.2">B.TECH COMPUTER SCIENCE  /  INDORE, INDIA</text>
+</g>
+<g transform="translate(969 183)">
+<circle r="148" fill="none" stroke="#A7E6CC" stroke-opacity=".11"/>
+<circle r="116" fill="none" stroke="#69C9AE" stroke-opacity=".28"/>
+<circle r="85" fill="#102A2C" stroke="#69D4B0" stroke-opacity=".40" stroke-dasharray="5 9"/>
+<path d="M-160 0H160M0-160V160M-113-113L113 113M-113 113L113-113" fill="none" stroke="#73C3B3" stroke-opacity=".10"/>
+<g stroke="#7DE7B8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-27-25L-55 0l28 25M27-25L55 0 27 25M14-35L-14 35"/></g>
+<g><circle cx="0" cy="-116" r="6.5" fill="#76F0C0"/><circle cx="116" cy="0" r="5" fill="#E5C68B"/><circle cx="-116" cy="0" r="4.5" fill="#77DAC8"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/></g>
+<g><circle cx="0" cy="148" r="4.5" fill="#8ADCC4"/><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="32s" repeatCount="indefinite"/></g>
+</g>
+<rect y="367" width="1200" height="3" fill="url(#accent)"/>
+</g></svg>

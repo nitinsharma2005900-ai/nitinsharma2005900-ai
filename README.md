@@ -1,18 +1,10 @@
 <div align="center">
 
-![Nitin Sharma — Developer portfolio](assets/profile-banner.svg)
+![Nitin Sharma — Software developer portfolio](assets/profile-banner.svg)
 
-# Hi, I'm Nitin Sharma
-
-**Python Backend Developer · Full-Stack Developer · Applied AI**
-
-![Animated developer focus](assets/developer-focus.svg)
-
-B.Tech Computer Science graduate &nbsp; • &nbsp; Indore, India &nbsp; • &nbsp; Open to entry-level software engineering roles
-
-[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nitinsharma2005900-ai)
-[![Explore projects](https://img.shields.io/badge/Explore_Projects-13775E?style=for-the-badge&logo=github&logoColor=white)](#selected-work)
-[![Live application](https://img.shields.io/badge/Live_Demo-283D48?style=for-the-badge&logo=vercel&logoColor=white)](https://web-ivory-alpha-56.vercel.app)
+[![Explore Projects](https://img.shields.io/badge/EXPLORE_PROJECTS-146B54?style=for-the-badge&logo=github&logoColor=white)](#selected-work)
+[![Live Application](https://img.shields.io/badge/LIVE_APPLICATION-293E47?style=for-the-badge&logo=vercel&logoColor=white)](https://web-ivory-alpha-56.vercel.app)
+[![Repositories](https://img.shields.io/badge/REPOSITORIES-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nitinsharma2005900-ai?tab=repositories)
 
 </div>
 
@@ -20,17 +12,13 @@ B.Tech Computer Science graduate &nbsp; • &nbsp; Indore, India &nbsp; • &nbs
 
 <img align="right" width="112" src="https://avatars.githubusercontent.com/u/226306362?v=4" alt="My current GitHub profile picture">
 
-I build software that brings together dependable backend services, responsive interfaces and practical AI. My projects explore how real business workflows can be translated into APIs, database models, secure permissions and usable applications.
+I'm a **Computer Science graduate** from Indore, India, interested in Python backend and full-stack software development. I build database-driven applications, secure REST APIs and practical AI agents, with an emphasis on maintainable code and real business workflows.
 
-I'm currently focused on **Python, FastAPI, SQL, React, agentic workflows and cloud deployment**, with an interest in backend and full-stack software engineering opportunities.
-
-I care about writing understandable code, testing important workflows and shipping applications that people can actually explore.
+Currently exploring **FastAPI, React, SQL, agentic AI and cloud deployment**. I enjoy turning requirements into usable software, testing important functionality and documenting how it works.
 
 <br clear="both"/>
 
 ## What I work on
-
-![Animated developer terminal illustrating my core skills](assets/developer-terminal.svg)
 
 <table>
 <tr><td width="33%" valign="top"><h3>01 / Backend</h3><p>REST APIs, data modeling, authentication, authorization and business rules.</p><code>Python · FastAPI · SQL</code></td><td width="33%" valign="top"><h3>02 / Full stack</h3><p>Responsive interfaces connected to persistent, database-driven services.</p><code>React · Next.js · Express</code></td><td width="33%" valign="top"><h3>03 / Applied AI</h3><p>Agent orchestration, document retrieval, research and safe analytics.</p><code>LangGraph · CrewAI · RAG</code></td></tr>
