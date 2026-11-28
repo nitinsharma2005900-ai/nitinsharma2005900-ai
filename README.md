@@ -6,6 +6,8 @@
 
 **Python Backend Developer · Full-Stack Developer · Applied AI**
 
+![Animated developer focus](assets/developer-focus.svg)
+
 B.Tech Computer Science graduate &nbsp; • &nbsp; Indore, India &nbsp; • &nbsp; Open to entry-level software engineering roles
 
 [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nitinsharma2005900-ai)
@@ -27,6 +29,8 @@ I care about writing understandable code, testing important workflows and shippi
 <br clear="both"/>
 
 ## What I work on
+
+![Animated developer terminal illustrating my core skills](assets/developer-terminal.svg)
 
 <table>
 <tr><td width="33%" valign="top"><h3>01 / Backend</h3><p>REST APIs, data modeling, authentication, authorization and business rules.</p><code>Python · FastAPI · SQL</code></td><td width="33%" valign="top"><h3>02 / Full stack</h3><p>Responsive interfaces connected to persistent, database-driven services.</p><code>React · Next.js · Express</code></td><td width="33%" valign="top"><h3>03 / Applied AI</h3><p>Agent orchestration, document retrieval, research and safe analytics.</p><code>LangGraph · CrewAI · RAG</code></td></tr>
