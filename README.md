@@ -3,7 +3,7 @@
 ![Nitin Sharma — Software developer portfolio](assets/profile-banner.svg)
 
 [![Explore Projects](https://img.shields.io/badge/EXPLORE_PROJECTS-146B54?style=for-the-badge&logo=github&logoColor=white)](#selected-work)
-[![Live Application](https://img.shields.io/badge/LIVE_APPLICATION-293E47?style=for-the-badge&logo=vercel&logoColor=white)](https://web-ivory-alpha-56.vercel.app)
+[![Live Application — AgentSphere](https://img.shields.io/badge/LIVE_APPLICATION-293E47?style=for-the-badge&logo=vercel&logoColor=white)](https://agentsphere-zeta.vercel.app)
 [![Repositories](https://img.shields.io/badge/REPOSITORIES-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nitinsharma2005900-ai?tab=repositories)
 
 </div>
